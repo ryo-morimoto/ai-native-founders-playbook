@@ -47,9 +47,10 @@ An MVP is an evidence machine, not the first full product. Its job is to test wh
    - Define expected scale, durability needs, dependencies to avoid, security expectations, test expectations, and accepted tradeoffs.
    - Keep architecture proportional to learning value.
 
-6. **Produce persistent context for coding agents**
-   - Generate `CLAUDE.md` / `AGENTS.md` style project context from the MVP scope.
+6. **Draft portable agent context for coding agents**
+   - Draft an agent-context artifact from the MVP scope using `templates/agent-context.md`.
    - Include product purpose, user, non-goals, constraints, commands, testing expectations, and safety boundaries.
+   - Do not automatically write to runtime memory files or project-level agent instruction files; ask the human before copying this artifact into any runtime-specific location.
 
 ## Outputs
 
@@ -58,7 +59,7 @@ Produce:
 - `mvp-scope.md`
 - `feature-change-policy.md`
 - `architecture-principles.md`
-- `agent-context.md`
+- `agent-context.md` portable context artifact
 
 ## Quality bar
 
