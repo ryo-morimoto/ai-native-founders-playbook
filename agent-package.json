@@ -1,0 +1,18 @@
+{
+  "name": "ai-native-founders-playbook",
+  "version": "0.1.0",
+  "description": "AI-native founder operating system based on Anthropic's Founder’s Playbook: pattern language, stage gates, and agent skills.",
+  "license": "MIT",
+  "type": "skill-pack",
+  "skills": [
+    "skills/idea-stage-validator",
+    "skills/mvp-scope-architect",
+    "skills/founder-bottleneck-auditor"
+  ],
+  "templates": "templates",
+  "references": "docs/references",
+  "adapters": {
+    "claude-code": "adapters/claude-code",
+    "codex": "adapters/codex"
+  }
+}

@@ -4,6 +4,19 @@ An agent-plugin / skill-pack design project based on Anthropic’s *The Founder�
 
 This repository is an early public working area for turning the playbook into a reusable **AI-native founder operating system**: pattern language, lifecycle model, stage gates, and executable agent skills.
 
+## Distribution priority
+
+The first supported path is **agent package manager installability**.
+
+That means the repository should become installable as a package/skill pack before it grows platform-specific integrations. Native support for Claude Code plugins and Codex plugins comes after the package-manager path works.
+
+```text
+Phase 1: agent package manager install
+Phase 2: runnable generic skill pack
+Phase 3: Claude Code native plugin packaging
+Phase 4: Codex native plugin packaging
+```
+
 ## Core thesis
 
 AI-native startups shift the founder bottleneck from execution to judgment.
@@ -29,6 +42,8 @@ The first implementation targets three high-leverage workflows:
 
 ```text
 .
+├── README.md
+├── agent-package.json              # package-manager metadata, once finalized
 ├── docs/
 │   ├── plans/
 │   └── references/
@@ -36,7 +51,10 @@ The first implementation targets three high-leverage workflows:
 │   ├── idea-stage-validator/
 │   ├── mvp-scope-architect/
 │   └── founder-bottleneck-auditor/
-└── templates/
+├── templates/
+└── adapters/
+    ├── claude-code/                # later native Claude Code plugin packaging
+    └── codex/                      # later native Codex packaging
 ```
 
 ## Source
@@ -47,4 +65,4 @@ This repository does not redistribute the source PDF; it contains an independent
 
 ## Status
 
-Initial planning stage.
+Initial planning stage. Current plan: make the package installable through an agent package manager first, then add native Claude Code and Codex packaging once the generic skill pack works.
