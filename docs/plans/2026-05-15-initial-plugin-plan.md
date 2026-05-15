@@ -1,6 +1,6 @@
 # AI-Native Founder Playbook Plugin Implementation Plan
 
-> **For Hermes:** Use subagent-driven-development skill to implement this plan task-by-task after the plan is reviewed.
+> **For agentic workers:** Use `executing-plans` to implement this plan task-by-task after review. If subagents are available, prefer subagent-driven-development for higher-quality parallel execution, but keep this plan as the source of truth.
 
 **Goal:** Build an installable public agent package / skill pack that operationalizes Anthropic’s *The Founder’s Playbook: Building an AI-Native Startup*.
 
