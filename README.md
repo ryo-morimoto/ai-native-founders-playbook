@@ -57,6 +57,17 @@ The first implementation targets three high-leverage workflows:
     └── codex/                      # later native Codex packaging
 ```
 
+## Install
+
+Initial package-manager support uses direct Hermes skill installation from raw `SKILL.md` URLs. See [`docs/references/install.md`](docs/references/install.md).
+
+```bash
+hermes skills install --yes --category ai-native-founders-playbook \
+  https://raw.githubusercontent.com/ryo-morimoto/ai-native-founders-playbook/main/skills/idea-stage-validator/SKILL.md
+```
+
+Repeat for the three core skills until package-level multi-skill installation is available.
+
 ## Source
 
 - Anthropic, *The Founder’s Playbook: Building an AI-Native Startup*.

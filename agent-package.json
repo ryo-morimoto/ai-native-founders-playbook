@@ -11,6 +11,17 @@
   ],
   "templates": "templates",
   "references": "docs/references",
+  "install": {
+    "hermes": {
+      "mode": "direct-skill-url",
+      "category": "ai-native-founders-playbook",
+      "urls": [
+        "https://raw.githubusercontent.com/ryo-morimoto/ai-native-founders-playbook/main/skills/idea-stage-validator/SKILL.md",
+        "https://raw.githubusercontent.com/ryo-morimoto/ai-native-founders-playbook/main/skills/mvp-scope-architect/SKILL.md",
+        "https://raw.githubusercontent.com/ryo-morimoto/ai-native-founders-playbook/main/skills/founder-bottleneck-auditor/SKILL.md"
+      ]
+    }
+  },
   "adapters": {
     "claude-code": "adapters/claude-code",
     "codex": "adapters/codex"
